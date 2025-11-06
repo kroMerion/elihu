@@ -1,0 +1,25 @@
+{
+    "name": "Richard Kidd",
+    "age": 105,
+    "address": {
+        "street": "Elizabeth Shores",
+        "city": "New Marisa",
+        "state": "Pennsylvania",
+        "zip": "28548"
+    },
+    "contact": {
+        "phone": "+1-250-349-6344x3344",
+        "servicePhone": "800565480"
+    },
+    "birthday": "1920-29-06",
+    "ip": "183.208.85.144",
+    "foo": "bar",
+    "profile": {
+        "about": "In itself business cultural success miss ask child. Benefit nothing eight nothing. Hold listen office four personal skin.",
+        "bio": "Activity small page father. Investment artist relationship between. Oil behind effort game work side."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
