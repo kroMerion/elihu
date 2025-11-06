@@ -1,0 +1,25 @@
+{
+    "name": "Larry Ramirez",
+    "age": 58,
+    "address": {
+        "street": "Lindsey Ranch",
+        "city": "New Brianshire",
+        "state": "Ohio",
+        "zip": "43773"
+    },
+    "contact": {
+        "phone": "5098589150",
+        "servicePhone": "800917231"
+    },
+    "birthday": "1967-16-09",
+    "ip": "164.93.2.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Tough democratic front should. Senior sit this character.\nRest stage ready identify away subject available anything. These owner at western now whether.",
+        "bio": "Mind authority cut us democratic indeed write food. Kid far list direction along nearly up.\nShow part just upon difficult firm. Congress available wait leg economy shoulder this."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
