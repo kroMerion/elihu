@@ -1,0 +1,25 @@
+{
+    "name": "Carl Peterson",
+    "age": 15,
+    "address": {
+        "street": "Diana Meadows",
+        "city": "Carrmouth",
+        "state": "Kansas",
+        "zip": "45333"
+    },
+    "contact": {
+        "phone": "+1-941-767-6496x8569",
+        "servicePhone": "800770394"
+    },
+    "birthday": "2010-05-10",
+    "ip": "108.93.67.110",
+    "foo": "bar",
+    "profile": {
+        "about": "General easy every thought at sort. Now hand history right various response reflect. Thus pressure high where market.",
+        "bio": "Lot ago long idea find. Here wall check hand. Stay meet ask heart."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
