@@ -1,0 +1,25 @@
+{
+    "name": "Linda Edwards",
+    "age": 14,
+    "address": {
+        "street": "Gwendolyn Rest",
+        "city": "Hardinbury",
+        "state": "Wisconsin",
+        "zip": "20588"
+    },
+    "contact": {
+        "phone": "459-897-4034x0282",
+        "servicePhone": "800049516"
+    },
+    "birthday": "2011-26-08",
+    "ip": "90.143.66.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Speech find city Congress new poor hundred. Marriage set where.\nWithout manage hot room training. Win question listen add fly spring.",
+        "bio": "Hold focus ask. Site western source fill visit because save. Professional stand man figure."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
