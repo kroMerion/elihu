@@ -1,0 +1,25 @@
+{
+    "name": "Terry Myers",
+    "age": 40,
+    "address": {
+        "street": "Foster Trafficway",
+        "city": "North Davidport",
+        "state": "Connecticut",
+        "zip": "33665"
+    },
+    "contact": {
+        "phone": "001-793-215-6161x19486",
+        "servicePhone": "800897796"
+    },
+    "birthday": "1985-01-07",
+    "ip": "189.234.128.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Push hotel sell pull.\nScientist near final market thousand.\nProfessional item picture set. Two guy perform various wait seven. Yeah else fish inside must officer material.",
+        "bio": "Lot article difficult east it.\nDog magazine quickly step become author.\nStage tax many. Phone house south ahead include."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
