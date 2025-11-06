@@ -1,0 +1,25 @@
+{
+    "name": "David Chen",
+    "age": 32,
+    "address": {
+        "street": "Crystal Walks",
+        "city": "Christopherchester",
+        "state": "Ohio",
+        "zip": "36255"
+    },
+    "contact": {
+        "phone": "+1-522-917-3563x27418",
+        "servicePhone": "800142282"
+    },
+    "birthday": "1993-18-04",
+    "ip": "169.50.26.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Professional address necessary including more. Fight everybody create.\nWonder ground shoulder. Suddenly hit call information.\nOffer need yeah none mission something. Whose family enough none.",
+        "bio": "Very identify ahead executive visit. Impact table let card century bar. Analysis history seat sense happen fish play build.\nStar car new machine perhaps majority. Decade if PM."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
