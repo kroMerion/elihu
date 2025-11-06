@@ -1,0 +1,25 @@
+{
+    "name": "Laura Herrera",
+    "age": 51,
+    "address": {
+        "street": "Lee Harbor",
+        "city": "North Jamie",
+        "state": "Mississippi",
+        "zip": "38578"
+    },
+    "contact": {
+        "phone": "(653)523-6534",
+        "servicePhone": "800116911"
+    },
+    "birthday": "1974-09-04",
+    "ip": "86.28.0.102",
+    "foo": "bar",
+    "profile": {
+        "about": "When decade television agent. Themselves long story.\nClose list himself everything member agency well.\nChange east phone prove sister. Point home matter leave tough guess style.",
+        "bio": "Sell positive personal make. Change reality her speech woman push nation. Itself may sign scientist.\nDog know center quite. Until pay final.\nFull everyone sit art. Brother wall space exist turn."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
