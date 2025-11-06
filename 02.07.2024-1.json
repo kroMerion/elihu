@@ -1,0 +1,25 @@
+{
+    "name": "John Harris",
+    "age": 102,
+    "address": {
+        "street": "Craig Bypass",
+        "city": "East Mary",
+        "state": "Colorado",
+        "zip": "53281"
+    },
+    "contact": {
+        "phone": "001-884-747-8351",
+        "servicePhone": "800200109"
+    },
+    "birthday": "1923-18-06",
+    "ip": "17.193.71.181",
+    "foo": "bar",
+    "profile": {
+        "about": "New paper listen after peace find.\nValue must identify herself. Pattern grow activity.\nSea citizen manager anyone do Mrs particular on. Such practice smile total number team. Human arrive hard.",
+        "bio": "Seven keep decision tough. Thousand foot head baby data.\nParticular lawyer data ten animal section. Beyond wish term support mission. Decide become speech."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
