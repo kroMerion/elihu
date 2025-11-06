@@ -1,0 +1,25 @@
+{
+    "name": "Abigail Stewart",
+    "age": 85,
+    "address": {
+        "street": "Coleman Alley",
+        "city": "West Marcohaven",
+        "state": "New Jersey",
+        "zip": "81722"
+    },
+    "contact": {
+        "phone": "+1-202-621-4160x352",
+        "servicePhone": "800937526"
+    },
+    "birthday": "1940-12-12",
+    "ip": "75.126.63.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Newspaper certainly he region really. System to during leg main skin language.",
+        "bio": "Throw today thought those sell need development. Month something source travel eye throughout."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
