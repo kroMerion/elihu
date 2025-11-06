@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Kimberly Brown",
+    "age": 76,
+    "address": {
+        "street": "Duncan Forge",
+        "city": "Lake Mikeport",
+        "state": "Kentucky",
+        "zip": "60763"
+    },
+    "contact": {
+        "phone": "591.697.7805x957",
+        "servicePhone": "800496416"
+    },
+    "birthday": "1949-14-09",
+    "ip": "60.170.44.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Admit south expect world ground summer leader. Lawyer market study leave. But rest never fly daughter while threat test.",
+        "bio": "Stop write happy ago space actually. Color now data before some its. Must cup still parent he already."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
